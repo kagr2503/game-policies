@@ -39,7 +39,7 @@ installed apps, web browsing history, payment info (Google Play handles it).
 - Being in the Families programme **restricts personalised ads and drops eCPM hard.**
   For an ad-funded title, set the target age bracket to **13+** unless you
   specifically want the families audience.
-- Keep `{{AGE_LIMIT}}` in the policy consistent with whatever you choose here.
+- Keep `13` in the policy consistent with whatever you choose here.
 
 ## Also required before launch
 

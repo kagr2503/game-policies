@@ -1,4 +1,4 @@
-# Legal pages for {{APP_NAME}}
+# Legal pages for Quiver
 
 Static legal pages hosted on GitHub Pages. Free, HTTPS by default, version
 controlled — and unlike a generator's hosted link, it cannot expire or be gated.
@@ -13,20 +13,20 @@ and a small ongoing cost for no benefit at this scale.
 
 | Placeholder | Meaning |
 |---|---|
-| `{{APP_NAME}}` | Final or working app name |
-| `{{ENTITY}}` | Publisher — your name, or a registered company |
-| `{{CONTACT_EMAIL}}` | Address for privacy requests (must be monitored) |
-| `{{EFFECTIVE_DATE}}` | e.g. 5 December 2026 |
-| `{{AGE_LIMIT}}` | Usually 13; must match the Play target age bracket |
-| `{{MEDIATED_NETWORKS}}` | **Every** AppLovin MAX adapter you actually enable |
+| `Quiver` | Final or working app name |
+| `Kapil Agrawal` | Publisher — your name, or a registered company |
+| `kapil25agrawal@gmail.com` | Address for privacy requests (must be monitored) |
+| `5 December 2026` | e.g. 5 December 2026 |
+| `13` | Usually 13; must match the Play target age bracket |
+| `Google AdMob, Unity Ads, Meta Audience Network, AppLovin, Mintegral, Liftoff (Vungle) and ironSource` | **Every** AppLovin MAX adapter you actually enable |
 
 Replace across all files:
 
 ```bash
-grep -rl '{{' . --include='*.html' --include='*.md' | xargs sed -i 's/{{APP_NAME}}/Your Game/g'
+grep -rl '{{' . --include='*.html' --include='*.md' | xargs sed -i 's/Quiver/Your Game/g'
 ```
 
-`{{MEDIATED_NETWORKS}}` is the one most often got wrong. Mediation pulls in a
+`Google AdMob, Unity Ads, Meta Audience Network, AppLovin, Mintegral, Liftoff (Vungle) and ironSource` is the one most often got wrong. Mediation pulls in a
 dozen networks and **each is a data recipient that must be named.** List only
 the adapters you switch on, and update this page whenever you add one.
 
