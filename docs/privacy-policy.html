@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — {{APP_NAME}}</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         line-height:1.6; max-width:46rem; margin:0 auto; padding:2rem 1.25rem; }
+  h1 { font-size:1.75rem; margin-bottom:.25rem; }
+  h2 { font-size:1.15rem; margin-top:2rem; }
+  .meta { opacity:.7; font-size:.9rem; margin-bottom:2rem; }
+  table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.95rem; }
+  th,td { border:1px solid rgba(128,128,128,.4); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+  code { font-size:.9em; }
+  footer { margin-top:3rem; font-size:.85rem; opacity:.7; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>{{APP_NAME}}</strong> &middot; Effective {{EFFECTIVE_DATE}}</p>
+
+<p>This policy explains what data <strong>{{APP_NAME}}</strong> ("the app") collects, why,
+and who it is shared with. The app is published by {{ENTITY}} ("we", "us").</p>
+
+<p>The app is funded by advertising. That means some data is shared with advertising
+partners, and this policy sets out exactly which and what for.</p>
+
+<h2>1. Data we collect</h2>
+
+<table>
+<tr><th>Category</th><th>Examples</th><th>Purpose</th></tr>
+<tr><td>Advertising identifier</td><td>Google Advertising ID (GAID)</td><td>Serving and measuring ads; frequency capping</td></tr>
+<tr><td>Device &amp; technical</td><td>Device model, OS version, language, country, screen size, coarse network type</td><td>Ad delivery, compatibility, crash diagnosis</td></tr>
+<tr><td>App usage</td><td>Levels started and completed, session length, in-app events, feature use, ads viewed</td><td>Improving game balance and measuring retention</td></tr>
+<tr><td>Crash &amp; diagnostics</td><td>Stack traces, device state at crash</td><td>Fixing defects</td></tr>
+<tr><td>Purchase records</td><td>Which in-app products were bought (handled by Google Play)</td><td>Granting entitlements, support</td></tr>
+<tr><td>Approximate location</td><td>Country/region, inferred from IP address</td><td>Ad relevance and legal compliance. We do <em>not</em> collect GPS or precise location.</td></tr>
+</table>
+
+<p>We do <strong>not</strong> ask for or collect your name, email address, phone number,
+contacts, photos, precise location, or microphone or camera access.</p>
+
+<h2>2. We do not require an account</h2>
+<p>The app can be used without registering. We do not build a profile tied to your real identity.</p>
+
+<h2>3. Third parties we share data with</h2>
+
+<p>The following partners process data on our behalf or as independent controllers.
+Each has its own privacy policy, linked below.</p>
+
+<table>
+<tr><th>Partner</th><th>Role</th><th>Policy</th></tr>
+<tr><td>Google AdMob</td><td>Advertising</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+<tr><td>AppLovin (MAX mediation)</td><td>Ad mediation</td><td><a href="https://www.applovin.com/privacy/">applovin.com/privacy</a></td></tr>
+<tr><td>Unity Ads / Unity Analytics</td><td>Advertising, engine services</td><td><a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></td></tr>
+<tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Analytics, crash reporting, configuration</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+<tr><td>Google Play Billing</td><td>Purchase processing</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+</table>
+
+<p><!-- EDIT THIS LIST to match the adapters you actually enable in AppLovin MAX.
+        Every mediated network is a data recipient and must be named. Remove any
+        you do not ship; add any you do. -->
+Ad mediation may route ad requests to additional advertising networks. Where enabled,
+these may include: {{MEDIATED_NETWORKS}}. Each such network receives your advertising
+identifier and technical device data in order to serve an ad.</p>
+
+<h2>4. Consent and your choices</h2>
+
+<p><strong>Consent (EEA, UK and Switzerland).</strong> Where required, we ask for your
+consent before using data for personalised advertising, through a Google-certified
+consent management platform shown when you first open the app. You may change or
+withdraw your choice at any time from the app's Settings screen.</p>
+
+<p><strong>Resetting or limiting your advertising ID.</strong> Android Settings &rarr;
+Privacy &rarr; Ads lets you delete your advertising ID or opt out of personalised ads
+device-wide. Doing so does not stop ads; it makes them less relevant.</p>
+
+<p><strong>Removing ads.</strong> The app offers in-app purchases that remove some or all
+advertising. Purchasing these reduces ad-related data sharing accordingly.</p>
+
+<h2>5. Legal bases (GDPR)</h2>
+<ul>
+  <li><strong>Consent</strong> — personalised advertising and related identifiers.</li>
+  <li><strong>Legitimate interests</strong> — crash diagnostics, fraud and invalid-traffic
+      prevention, aggregate game-balance analytics.</li>
+  <li><strong>Contract</strong> — delivering purchased in-app products.</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, delete,
+restrict or object to processing of your data, to data portability, and to withdraw
+consent. EEA/UK residents may also lodge a complaint with their supervisory authority.</p>
+<p>California residents may request disclosure or deletion of personal information and
+may opt out of its "sale" or "sharing" as those terms are defined under the CCPA/CPRA.
+We do not sell personal information for money; sharing data with advertising partners
+for personalised advertising may constitute "sharing" under that law, and the in-app
+consent controls let you opt out.</p>
+<p>To exercise any of these, contact <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.
+We respond within 30 days. We may need to ask for your advertising ID to locate your data,
+since we hold no other identifier for you.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed to children under {{AGE_LIMIT}} and we do not knowingly collect
+personal data from them. If you believe a child has provided such data, contact us and we
+will delete it. Where a user is identified as a child, personalised advertising is disabled.</p>
+
+<h2>8. Retention</h2>
+<p>Analytics and advertising data are retained for as long as needed for the purposes above,
+subject to each partner's own retention schedule (commonly 2&ndash;14 months for
+ad-identifier data, and up to 90 days for crash reports). Aggregated statistics that
+cannot identify a device may be kept indefinitely.</p>
+
+<h2>9. International transfers</h2>
+<p>Our partners operate globally, so data may be processed outside your country,
+including in the United States. Transfers rely on the safeguards each partner provides,
+such as the European Commission's Standard Contractual Clauses.</p>
+
+<h2>10. Security</h2>
+<p>Data in transit is encrypted with TLS. Game progress is stored locally on your device.
+No method of transmission or storage is completely secure, and we cannot guarantee
+absolute security.</p>
+
+<h2>11. Changes</h2>
+<p>We will update this page when our practices change and revise the effective date above.
+Material changes will be announced in the app.</p>
+
+<h2>12. Contact</h2>
+<p>{{ENTITY}}<br>
+<a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+
+<footer>Last updated {{EFFECTIVE_DATE}}.</footer>
+
+</body>
+</html>
