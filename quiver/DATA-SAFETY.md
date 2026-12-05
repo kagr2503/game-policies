@@ -33,13 +33,20 @@ Name, email address, phone number, address, contacts, photos/videos, audio,
 files/documents, calendar, SMS/call log, health/fitness, precise location,
 installed apps, web browsing history, payment info (Google Play handles it).
 
-## Age / content
+## Age / content — DECIDED: 13+
 
-- Target age group decides whether **Designed for Families** applies.
-- Being in the Families programme **restricts personalised ads and drops eCPM hard.**
-  For an ad-funded title, set the target age bracket to **13+** unless you
-  specifically want the families audience.
-- Keep `13` in the policy consistent with whatever you choose here.
+**Target age: 13+ / general audience.** Quiver stays OUT of Play's Designed for
+Families programme, so personalised ads remain enabled and eCPM holds at full
+value (roughly 2-3x a families-restricted title). The policy states age 13,
+consistent with this declaration.
+
+Set in Play Console: **App content -> Target audience -> 13+**. Do not opt into
+the Families programme.
+
+Caution: Play can reclassify an app into Families on **content signals** even
+when 13+ is declared. If the art reads as primarily child-appealing, ad
+personalisation gets restricted and revenue drops sharply. This is therefore an
+**art-direction constraint**, not just a form answer.
 
 ## Also required before launch
 
