@@ -1,6 +1,6 @@
-# Legal pages for Quiver
+# Quiver — public pages
 
-Static legal pages hosted on GitHub Pages. Free, HTTPS by default, version
+Public-facing pages for **Quiver** (arrow puzzle game), hosted on GitHub Pages. Free, HTTPS by default, version
 controlled — and unlike a generator's hosted link, it cannot expire or be gated.
 
 ## Why not S3
