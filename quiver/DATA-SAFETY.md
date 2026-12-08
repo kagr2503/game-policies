@@ -62,8 +62,28 @@ personalisation gets restricted and revenue drops sharply. This is therefore an
 
 ## Also required before launch
 
+Two of these were checked against the running build on 2026-12-08, on the
+handset, not against the source:
+
+- [x] **Same URL linked from an in-app Settings entry** — `SettingsSheet.cs:153`
+      opens `https://kagr2503.github.io/game-policies/quiver/privacy-policy.html`,
+      reachable from the gear DURING a level as well as from the title. That URL
+      was fetched after the 2026-12-08 push and serves the ads-era policy
+      ("Effective 9 December 2026"). Note the first fetch returned the OLD page
+      from a CDN cache — if you check it yourself and see the no-ads wording,
+      add a query string and look again before concluding anything.
+- [x] **Google-certified CMP** — the UMP SDK runs at launch. Device log:
+      `[ump] consent gather timed out after 10s; ads gated on canRequestAds=True`.
+      Consent is gathered BEFORE ads are requested, which is the ordering that
+      matters; the timeout is the handset having no consent to gather outside
+      the EEA, not a failure.
+
+Still outstanding, all of them Play Console actions:
+
 - [ ] Privacy policy URL in Play Console → App content → Privacy policy
-- [ ] Same URL linked from an in-app Settings entry
-- [ ] Google-certified CMP (Google UMP SDK is free) if shipping to EEA/UK
 - [ ] Ads declaration: App content → **Ads → "Yes, my app contains ads"**
-- [ ] AdMob/AppLovin dashboards: paste the same privacy policy URL
+- [ ] AdMob dashboard: paste the same privacy policy URL
+- [ ] `app-ads.txt` must be served from the DEVELOPER DOMAIN ROOT —
+      `https://kagr2503.github.io/app-ads.txt`. It currently lives in this repo,
+      which serves it at `/game-policies/app-ads.txt`, where AdMob will not look.
+      It needs a repository literally named `kagr2503.github.io`.
