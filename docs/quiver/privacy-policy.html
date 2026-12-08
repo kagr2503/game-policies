@@ -21,102 +21,134 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta"><strong>Arrow Escape</strong> &middot; Effective 7 December 2026</p>
+<p class="meta"><strong>Arrow Escape</strong> &middot; Effective 9 December 2026</p>
 
-<p class="lede"><strong>Arrow Escape collects no personal data at all.</strong> It has no
-advertising, no analytics, no crash reporting, no accounts and no in-app purchases. It
-does not send any information about you or your device off your phone.</p>
+<p class="lede"><strong>Arrow Escape shows ads and measures how the game is played.</strong>
+It has no accounts, no sign-in, no in-app purchases and no real-money payments, and it
+never asks you for your name, email or any other personal detail. What it does send is
+the advertising and diagnostic data described below, through Google.</p>
 
 <p>This policy explains what the app does with data, and is published by Kapil Agrawal
-("we", "us"). It describes the version currently on Google Play.</p>
+("we", "us"). It describes the version currently on Google Play. An earlier version of
+Arrow Escape contained no advertising or analytics code at all; this policy replaces the
+one that described it.</p>
 
 <h2>1. Data we collect</h2>
 
-<p>None. Specifically, the app does <strong>not</strong> collect, transmit or share:</p>
+<p>We collect nothing directly and we operate no servers of our own. The data below is
+collected by Google software built into the app, and we see only aggregated reports.</p>
 
 <table>
-<tr><th>Category</th><th>Status in this app</th></tr>
-<tr><td>Advertising identifier (GAID)</td><td>Not collected. The app contains no advertising SDK and does not request the <code>AD_ID</code> permission.</td></tr>
-<tr><td>Analytics and app-usage data</td><td>Not collected. The app contains no analytics SDK.</td></tr>
-<tr><td>Crash and diagnostic reports</td><td>Not collected by us. The app contains no crash-reporting SDK.</td></tr>
-<tr><td>Purchase records</td><td>None exist. The app has no in-app purchases and no billing integration. Coins are an in-game score earned by playing; they cannot be bought.</td></tr>
-<tr><td>Name, email, phone, contacts, photos</td><td>Never requested.</td></tr>
-<tr><td>Location, precise or approximate</td><td>Never requested or inferred.</td></tr>
-<tr><td>Microphone, camera</td><td>Never requested.</td></tr>
+<tr><th>Data</th><th>What happens</th></tr>
+<tr><td>Advertising identifier (GAID)</td>
+    <td>Used by Google AdMob to select and measure ads, and to limit how often you see
+    the same one. The app declares the <code>AD_ID</code> permission.</td></tr>
+<tr><td>Approximate location</td>
+    <td>Derived by Google from your IP address, to the level of a region or city &mdash;
+    used to choose region-appropriate ads and to decide which privacy rules apply to you.
+    The app does <strong>not</strong> request GPS or any Android location permission, and
+    cannot see your precise location.</td></tr>
+<tr><td>App activity</td>
+    <td>In-game events such as a level started, finished or failed, and which rank you
+    reached. Used to understand where the game is too hard or too easy. These are events
+    about the game, not about you.</td></tr>
+<tr><td>Crash and diagnostic reports</td>
+    <td>If the app crashes, Firebase Crashlytics sends the crash itself plus device model,
+    operating-system version and the level you were on, so the fault can be found.</td></tr>
+<tr><td>Device and app information</td>
+    <td>Device model, OS version, language, country and app version, sent with the above.</td></tr>
 </table>
 
-<h2>2. What is stored, and where</h2>
+<p>We do <strong>not</strong> collect, and the app contains no code to collect: your name,
+email address, phone number, postal address, contacts, photos, videos, audio, files,
+calendar, SMS or call logs, health or fitness data, precise location, the list of other
+apps installed on your device, or your web browsing history. There are no in-app purchases,
+so there is no payment or purchase history of any kind.</p>
 
-<p>Your game progress &mdash; levels completed, stars, coin balance and settings &mdash; is
-saved <strong>only on your own device</strong>, in the app's private storage. We cannot see
-it. It is not uploaded anywhere, and it is not synced between devices.</p>
+<h2>2. Advertising</h2>
 
-<p>Uninstalling the app deletes this data. That is also the only way to erase it, and it
-is irreversible: because nothing is stored on a server, progress cannot be restored
-afterwards.</p>
+<p>Ads are supplied by <strong>Google AdMob</strong>. The format you will see is a
+<em>rewarded</em> ad: it appears only when you choose to watch one in exchange for more
+arrows, never in the middle of a puzzle, and declining costs you nothing but the reward.</p>
 
-<h2>3. No account, and the two permissions the app asks for</h2>
+<p>Ads may be <em>personalised</em> &mdash; selected using the advertising identifier and
+approximate location above &mdash; where that is permitted and where you have agreed to it.
+You can reset or delete your advertising identifier at any time in Android under
+<em>Settings &rarr; Privacy &rarr; Ads</em>, which starts the profile again from scratch,
+or turn off ad personalisation there entirely.</p>
 
-<p>The app can be played without registering, because there is nothing to register with.</p>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app
+shows a consent form the first time it runs, using Google's User Messaging Platform. Ads
+are not requested until you have answered it, and choosing non-personalised ads is a real
+option that keeps the game fully playable. You can reopen that choice from the in-game
+settings.</p>
 
-<p>Android lists exactly two permissions for this app, and we would rather explain them
-than have you wonder:</p>
+<h2>3. Measurement and configuration</h2>
 
-<table>
-<tr><th>Permission</th><th>Why it is there</th></tr>
-<tr><td><code>VIBRATE</code></td><td>The short buzz when a piece moves or a level is
-cleared. You can turn it off in the app's Settings.</td></tr>
-<tr><td><code>INTERNET</code></td><td>Added automatically by the game engine we build
-with, not requested by us. <strong>The app does not use it to send or receive anything.</strong>
-Its puzzles are bundled inside the app file and read from local storage; the one place the
-code reads that file uses a web-style address that points inside the app itself, which is
-how Android packages work, not a connection to the internet.</td></tr>
-</table>
+<p>The app uses <strong>Google Firebase Analytics</strong> to count the in-game events in
+section 1, <strong>Firebase Remote Config</strong> to adjust game settings (such as how
+many arrows an attempt gives) without shipping an update, and
+<strong>Firebase Crashlytics</strong> to report crashes. None of these identify you by
+name, and none of them read anything from your device beyond what is listed above.</p>
 
-<p>There is no advertising, analytics, crash-reporting or payment code in the app to make
-a network request even if it wanted to.</p>
+<h2>4. What is stored on your phone</h2>
 
-<h2>4. Third parties</h2>
+<p>Your progress &mdash; levels cleared, stars, coins, boosters, rank and your settings
+&mdash; is stored only on your device, in the app's own private storage. It is not
+uploaded anywhere, it is not backed up to us, and there is no account to carry it to
+another phone. Uninstalling the app deletes it permanently.</p>
 
-<p>We share data with no one, because we hold none.</p>
+<h2>5. Third parties</h2>
 
-<p>Google Play distributes the app and operates independently of it. Anything Google Play
-collects as part of distributing or updating the app &mdash; for example download records,
-or operating-system crash reports where you have enabled them in Android's own settings
-&mdash; is governed by
-<a href="https://policies.google.com/privacy">Google's privacy policy</a>, not this one.
-The app itself does not send Google, or anyone else, information about you.</p>
+<p>The data in section 1 is processed by <strong>Google</strong>, as the provider of
+AdMob and Firebase, and is shared with advertisers and their measurement partners through
+Google's advertising systems. That transfer is what makes a free, ad-supported game
+possible, and it is the reason section 1 is written the way it is.</p>
 
-<h2>5. Your rights</h2>
+<ul>
+  <li>Google Privacy Policy &mdash;
+      <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>How Google uses data from apps that use its services &mdash;
+      <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+</ul>
 
-<p>Rights of access, correction, deletion, portability and objection &mdash; under the GDPR,
-the UK GDPR, the CCPA/CPRA and similar laws &mdash; apply to personal data held about you.
-We hold none, so there is nothing for us to disclose, export or delete, and we have no way
-to identify you. We do not sell or share personal information as those terms are defined
-under the CCPA/CPRA.</p>
+<p>Google Play itself also collects data as part of distributing and updating the app
+&mdash; download records, and operating-system crash reports where you have enabled them
+in Android's own settings. That is governed by Google's policy, not this one.</p>
 
-<p>If you would like to confirm any of this, contact
-<a href="mailto:kapil25agrawal@gmail.com">kapil25agrawal@gmail.com</a>. We respond within
-30 days.</p>
+<h2>6. Your rights</h2>
 
-<h2>6. Children</h2>
+<p>Because the game holds no account and no profile tied to your identity, there is no
+stored record of you for us to retrieve or delete. The controls that do apply are:</p>
 
-<p>The app is not directed to children under 13. As it collects no data from anyone, it
-collects none from children. There is no advertising in the app, personalised or
-otherwise.</p>
+<ul>
+  <li><strong>Reset or delete your advertising ID</strong>, or turn off ad personalisation,
+      in Android: <em>Settings &rarr; Privacy &rarr; Ads</em>.</li>
+  <li><strong>Change your consent answer</strong> (EEA, UK, Switzerland) from the in-game
+      settings screen.</li>
+  <li><strong>Delete everything the app holds</strong> by uninstalling it, which removes
+      all local progress.</li>
+  <li><strong>Ask us</strong>, if you believe data relating to you is held, by emailing the
+      address in section 8. We will respond within 30 days.</li>
+</ul>
 
-<h2>7. Changes</h2>
+<h2>7. Children</h2>
 
-<p>We will update this page when our practices change, and revise the effective date above.
-If a future version of Arrow Escape introduces advertising, analytics or purchases, this
-policy will be updated to describe them <em>before</em> that version is released, and the
-Google Play data-safety declaration will be updated in the same release.</p>
+<p>Arrow Escape is intended for players aged 13 and over and is not directed to children
+under 13. It is not part of Google Play's Designed for Families programme. We do not
+knowingly collect data from children under 13; if you believe a child has used the app and
+you want their advertising identifier reset, the Android control in section 6 does that
+immediately, and you may also contact us.</p>
 
-<h2>8. Contact</h2>
-<p>Kapil Agrawal<br>
+<h2>8. Changes and contact</h2>
+
+<p>If a future version changes what the app collects, this policy is updated before that
+version is published, and the effective date at the top changes with it.</p>
+
+<p>Questions, or any request under section 6:
 <a href="mailto:kapil25agrawal@gmail.com">kapil25agrawal@gmail.com</a></p>
 
-<footer>Last updated 7 December 2026.</footer>
+<footer>Last updated 9 December 2026.</footer>
 
 </body>
 </html>

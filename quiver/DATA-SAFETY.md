@@ -22,10 +22,22 @@ common than having a thin policy.
 | Crash logs | Yes | Yes | Crash logging / diagnostics | Required |
 | Diagnostics (performance) | Yes | Yes | Diagnostics | Required |
 | Approximate location | Yes | Yes | Advertising or marketing | Required |
-| Purchase history | Yes | No | App functionality | Required |
 
 "Shared" is Yes wherever an ad SDK or Firebase receives the data — that is the
 definition Play uses, and ad mediation does transfer it to third parties.
+
+**Purchase history was removed from this table on 2026-12-09.** It had been
+declared Yes/App functionality, and it is false: the build contains no billing
+client and no `com.android.vending.BILLING` permission — boosters are bought
+with in-game coins, which are not money. Over-declaring is not the safe side of
+this form; the policy and the form have to describe the same app, and a
+declared data type that the app cannot produce is the kind of mismatch that
+invites a review.
+
+**Approximate location stays Yes.** It is not a permission the app requests —
+there is no GPS and no Android location permission in the manifest — but Google
+derives region from the IP address for ad selection, and Play counts that as
+collection. Declaring it is correct; the policy says the same in section 1.
 
 ## Do NOT declare (we do not collect these)
 
