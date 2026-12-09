@@ -121,5 +121,33 @@ Found while checking the above, and not previously recorded anywhere:
       The registered app entry was never given a package name or store link, so the
       handset's real requests cannot be matched to it and land on an unconfirmed
       second entry instead. The 0-vs-8 split across the two entries is the proof,
-      and it is why the listed app is capped. Fixing it means linking the store
-      listing — an account change, so leave it to the account owner.
+      and it is why the listed app is capped.
+
+      **Attempted on 2026-12-09; BLOCKED, and the blocker is structural.** The fix
+      path is real and short — Apps → Apps to confirm → *Finish setup* → under
+      "Choose setup option" pick the SECOND radio, **"Add com.kagr.quiver to an
+      existing AdMob app"**, then select *Arrow Escape* `…~2442183005` from the
+      one-row picker. But the wizard's **Continue stays disabled until an app store
+      is selected**, and no true store can be given:
+      - *Link to Google Play* searched for `com.kagr.quiver` and returned nothing.
+        That is not a broken search: the same box searched for "Arrow Escape" and
+        returned a full page of same-named games from Pudugame, Tiker Games and
+        others. **The search works; our app simply is not in Play's public index,
+        because a closed-testing app has no public listing.** Do not "Add" any of
+        those rows — they are other developers' apps.
+      - The other checkboxes (Amazon, OPPO, Samsung, VIVO, Xiaomi) would each be a
+        false statement. Ticking one DOES enable Continue — that is how the
+        required-field was identified — but it was unticked and nothing submitted.
+
+      **So this unblocks the moment the app has a public listing (open testing or
+      production), and at that point it is a four-click job that MUST be done** —
+      it is the difference between limited and full ad serving on the entry whose
+      App ID the shipped binary actually carries.
+
+      Beware the default: *Finish setup*'s first radio is **"Set up com.kagr.quiver
+      as a NEW AdMob app"**, pre-selected, and its URL is literally `/apps/create`.
+      Taking it would mint a THIRD entry with a new App ID that no shipped build
+      references.
+
+      Not urgent while in closed testing — the capped entry has earned $0.01 across
+      8 requests — but it belongs on the launch checklist, not the backlog.
