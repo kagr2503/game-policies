@@ -78,12 +78,48 @@ handset, not against the source:
       matters; the timeout is the handset having no consent to gather outside
       the EEA, not a failure.
 
-Still outstanding, all of them Play Console actions:
+Console state re-read on 2026-12-09, item by item, in the consoles
+themselves. Three of these were already done and had been sitting here marked
+outstanding; one is real and one turned out never to have been a real task.
 
-- [ ] Privacy policy URL in Play Console → App content → Privacy policy
-- [ ] Ads declaration: App content → **Ads → "Yes, my app contains ads"**
-- [ ] AdMob dashboard: paste the same privacy policy URL
-- [ ] `app-ads.txt` must be served from the DEVELOPER DOMAIN ROOT —
-      `https://kagr2503.github.io/app-ads.txt`. It currently lives in this repo,
-      which serves it at `/game-policies/app-ads.txt`, where AdMob will not look.
-      It needs a repository literally named `kagr2503.github.io`.
+- [x] **Privacy policy URL in Play Console** — done **6 Dec 2026**. App content →
+      Actioned → *Privacy policy*, expanded to show
+      `https://kagr2503.github.io/game-policies/quiver/privacy-policy.html`,
+      byte-identical to the URL this repo serves.
+- [x] **Ads declaration** — done **9 Dec 2026**, together with *Data safety* and
+      *Advertising ID*, all three last-edited the same day. App content shows
+      **11 actioned declarations and an EMPTY "Need attention" tab**, which is the
+      check worth repeating: it is one read that covers every declaration at once,
+      rather than opening eleven of them.
+- [n/a] **AdMob dashboard privacy policy URL** — *there is no such field.* AdMob →
+      Apps → Arrow Escape → App settings offers only App name, App ID, App store
+      details, App verification, Approval status, Linked services, frequency
+      capping and high-engagement ads. The privacy-policy requirement is met by
+      the Play listing and by the consent message, not by anything pasted into
+      AdMob. This line was asking for work that cannot be done.
+- [ ] **`app-ads.txt` is served from NO url at all** — worse than this file used to
+      claim. Measured, all three 404:
+      `kagr2503.github.io/app-ads.txt`,
+      `kagr2503.github.io/game-policies/app-ads.txt`,
+      `kagr2503.github.io/game-policies/docs/app-ads.txt`.
+      The file sits at this repo's ROOT and Pages serves only `/docs`, so it is not
+      at the wrong address — it is at none. AdMob reads
+      `https://kagr2503.github.io/app-ads.txt`, which needs a repository literally
+      named `kagr2503.github.io`. Copying it into `docs/` does NOT fix this; the
+      path would still be under `/game-policies/`.
+
+Found while checking the above, and not previously recorded anywhere:
+
+- [ ] **AdMob has the app TWICE, and ad serving is limited because of it.**
+      Apps list: *Arrow Escape*, App ID `ca-app-pub-5163793493972176~2442183005`,
+      **Approval status "Requires review"**, status detail **"Limited ad serving —
+      Add store to lift limit"**, Stores **"Add store"**, package name **"—"**, and
+      **0 requests in the last 7 days**. Meanwhile Apps → **"Apps to confirm (1)"**
+      lists *Arrow Escape*, package **`com.kagr.quiver`**, status **"Setup
+      incomplete"**, **8 ad requests in the last 7 days**, offering *Finish setup*
+      / *Not my app*.
+      The registered app entry was never given a package name or store link, so the
+      handset's real requests cannot be matched to it and land on an unconfirmed
+      second entry instead. The 0-vs-8 split across the two entries is the proof,
+      and it is why the listed app is capped. Fixing it means linking the store
+      listing — an account change, so leave it to the account owner.
